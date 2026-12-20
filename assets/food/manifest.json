@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Aloo Paratha",
+    "img": "alooparatha.png"
+  },
+  {
+    "name": "Pickle",
+    "img": "pickle.png"
+  },
+  {
+    "name": "Chutney",
+    "img": "chutney.png"
+  },
+  {
+    "name": "Milk",
+    "img": "milk.png"
+  },
+  {
+    "name": "Chocos/Corn Flakes",
+    "img": "chocoscornflakes.png"
+  },
+  {
+    "name": "Bread",
+    "img": "bread.png"
+  },
+  {
+    "name": "Butter",
+    "img": "butter.png"
+  },
+  {
+    "name": "Jam",
+    "img": "jam.png"
+  },
+  {
+    "name": "Egg",
+    "img": "egg.png"
+  },
+  {
+    "name": "Tea/Coffee",
+    "img": "teacoffee.png"
+  },
+  {
+    "name": "Banana",
+    "img": "banana.png"
+  },
+  {
+    "name": "Dal Puri",
+    "img": "dalpuri.png"
+  },
+  {
+    "name": "Ghughni",
+    "img": "ghughni.png"
+  },
+  {
+    "name": "Utthapam",
+    "img": "utthapam.png"
+  },
+  {
+    "name": "Besan Chilla",
+    "img": "besanchilla.png"
+  },
+  {
+    "name": "Methi Paratha",
+    "img": "methiparatha.png"
+  },
+  {
+    "name": "Chhole Bhature",
+    "img": "chholebhature.png"
+  },
+  {
+    "name": "Idli Sambhar",
+    "img": "idlisambhar.png"
+  },
+  {
+    "name": "Masala Dosa",
+    "img": "masaladosa.png"
+  },
+  {
+    "name": "Veg Biryani",
+    "img": "vegbiryani.png"
+  },
+  {
+    "name": "Paneer Butter Masala",
+    "img": "paneerbuttermasala.png"
+  },
+  {
+    "name": "Veg Raita",
+    "img": "vegraita.png"
+  },
+  {
+    "name": "Chicken Biryani",
+    "img": "chickenbiryani.png"
+  },
+  {
+    "name": "Rajma",
+    "img": "rajma.png"
+  },
+  {
+    "name": "Boondi Raita",
+    "img": "boondiraita.png"
+  },
+  {
+    "name": "Sarso Fish Curry",
+    "img": "sarsofishcurry.png"
+  },
+  {
+    "name": "Roti",
+    "img": "roti.png"
+  },
+  {
+    "name": "Dal",
+    "img": "dal.png"
+  },
+  {
+    "name": "Sambhar",
+    "img": "sambhar.png"
+  },
+  {
+    "name": "Salad",
+    "img": "salad.png"
+  },
+  {
+    "name": "Matar Paneer",
+    "img": "matarpaneer.png"
+  },
+  {
+    "name": "Aloo with Green Peas and Tomato Curry",
+    "img": "aloowithgreenpeasandtomatocurry.png"
+  },
+  {
+    "name": "Curd",
+    "img": "curd.png"
+  },
+  {
+    "name": "Egg Curry",
+    "img": "eggcurry.png"
+  },
+  {
+    "name": "Pumpkin Chana",
+    "img": "pumpkinchana.png"
+  },
+  {
+    "name": "Buttermilk",
+    "img": "buttermilk.png"
+  },
+  {
+    "name": "Aloo Cabbage Peas",
+    "img": "aloocabbagepeas.png"
+  },
+  {
+    "name": "Fish Curry",
+    "img": "fishcurry.png"
+  },
+  {
+    "name": "Kadhi Pakoda",
+    "img": "kadhipakoda.png"
+  },
+  {
+    "name": "Litchi Juice",
+    "img": "litchijuice.png"
+  },
+  {
+    "name": "Biscuit",
+    "img": "biscuit.png"
+  },
+  {
+    "name": "Namkin",
+    "img": "namkin.png"
+  },
+  {
+    "name": "Vada Pav",
+    "img": "vadapav.png"
+  },
+  {
+    "name": "Kachori",
+    "img": "kachori.png"
+  },
+  {
+    "name": "Veg Pakoda",
+    "img": "vegpakoda.png"
+  },
+  {
+    "name": "Dahi Bada",
+    "img": "dahibada.png"
+  },
+  {
+    "name": "Papri Chat",
+    "img": "paprichat.png"
+  },
+  {
+    "name": "Samosa",
+    "img": "samosa.png"
+  },
+  {
+    "name": "Mix Veg",
+    "img": "mixveg.png"
+  },
+  {
+    "name": "Fryms",
+    "img": "fryms.png"
+  },
+  {
+    "name": "Veg Manchurian",
+    "img": "vegmanchurian.png"
+  },
+  {
+    "name": "Rice Kheer",
+    "img": "ricekheer.png"
+  },
+  {
+    "name": "Rice",
+    "img": "rice.png"
+  },
+  {
+    "name": "Chana Masala",
+    "img": "chanamasala.png"
+  },
+  {
+    "name": "Fruit Custard",
+    "img": "fruitcustard.png"
+  },
+  {
+    "name": "Paneer Do Pyaza",
+    "img": "paneerdopyaza.png"
+  },
+  {
+    "name": "Kadai Chicken",
+    "img": "kadaichicken.png"
+  },
+  {
+    "name": "Dal Tadka",
+    "img": "daltadka.png"
+  },
+  {
+    "name": "Aloo Soyabin",
+    "img": "aloosoyabin.png"
+  },
+  {
+    "name": "Khadhai Paneer",
+    "img": "khadhaipaneer.png"
+  },
+  {
+    "name": "Chicken",
+    "img": "chicken.png"
+  },
+  {
+    "name": "Jeera Rice",
+    "img": "jeerarice.png"
+  },
+  {
+    "name": "Dal Makhani",
+    "img": "dalmakhani.png"
+  }
+]
