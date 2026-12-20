@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hall Bites</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <header>
+        <button onclick="goHome()" id="imgbutton"><img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" ></button>
+        
+        <nav class="headnav">
+            <ul class="">
+                <li class=""><a href="menu.html" class="headerStyle">Menu</a></li>
+                <li><a href="foodometer.html" class="headerStyle">Foodometry</a></li>
+                <li><a href="community.html" class="headerStyle">Community</a></li>
+                <li><button onclick="userInteraction()"  class="headerButtonStyle">User↗<br>
+                    <span id="userText">.</span></button></li>
+                <li><button id="adminId" onclick="adminOpen()" class="adminPower">ADMIN</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+       <section class="split star screen centrecard">
+            <div class="procard">
+                <div id="hero1">
+                    <p class="doublehero">KGP Food-O-Meter</p>
+                    <div>
+                        <p class="hero tagline">
+                            <strong>Know Whats Cooking!</strong><br>
+                            Explore More<br>
+                            Discover More<br>
+                            Never Miss your Favourites<br>
+                        </p>
+                    </div>
+                </div>
+                <div id="hero2">
+                    <p class="doublehero">KGP Menu</p>
+                    <div>
+                        <p class="hero tagline">
+                            More Ratings<br>
+                            More Voices<br>
+                            <strong>Better Mess Meals!</strong>
+                        </p>
+                    </div>
+                </div>
+                <div id="hero0">
+                    <p class="doublehero">KGP Community</p>
+                    <div>
+                        <p class="hero tagline">
+                            Share Feedback<br>
+                            Vote in Polls<br>
+                            <strong>Your Voice Matters!</strong>
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="split">
+                    <div class="sumocard rightmidcard">
+                        <button onclick="leftHero()" class="lrbutton">←</button>
+                    </div>
+                    <span class="maincard"></span>
+                    <div class="sumocard leftmidcard">
+                        <button onclick="rightHero()" class="lrbutton">→</button>
+                    </div>
+                        
+                </div>
+            </div>
+            <div id="imghero1" class="maxcard ht">
+                <img class = "imgseq" src="assets/KGP Food-O-Meter_ Better Mess Meals.png" alt="page">
+            </div>
+            <div id="imghero2" class="maxcard ht">
+                <img class = "imgseq" src="assets/HallBite Menu Board.png" alt="page">
+            </div>
+            <div id="imghero0" class="maxcard ht">
+                <img class = "imgseq" src="assets/HallBite Mess Community Banner.png" alt="page">
+            </div>
+       </section> 
+
+       <section class="screen_2 abt_bg ">
+            <div class="split ht ">
+                <div class="maincard ">
+                    <h2 class="orangered briefcase">ABOUT HALLBITE</h2>
+                    <h2 class="hero">A Better Dining Experience, Together.</h2>
+                    <div class="">
+                        <p>
+                            HallBite is a student-driven platform built to make dining at IIT Kharagpur a better experience.
+
+From discovering what's on the menu to rating your favourite meals and sharing your dining experiences, HallBite brings the campus food community together.
+
+We believe every student deserves a voice at the dining table. Because better feedback leads to better experiences, and every bite has a story to tell.
+                        </p>
+                    </div>
+                    <hr class="black">
+                    <p>Made for the IIT KGP Community</p>
+                </div>
+                <div class="maincard centrecard classical_bg">
+                    <img class="imgfit imgabt " src="assets/Screenshot 2026-12-16 at 2.46.33 AM.png" alt="about_us.png">
+                </div>
+                
+            </div>
+       </section>
+
+       
+
+       <section>
+            <ul>
+                <li>Special Meal</li>
+                <li>Menu Preview</li>
+                <li><a href="">EXPLORE</a></li>
+            </ul>
+            <br>
+            <span>Description</span>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maxime nulla asperiores ex aut praesentium voluptates. Quod totam et temporibus, eius officia quasi esse, animi reiciendis necessitatibus ratione, hic est exercitationem. Obcaecati illo dolor quasi amet ratione hic soluta corrupti.</p>
+
+            <span>Lal Bahadur Shastri</span>
+            <span>14 December 2026</span>
+            <span>Monday</span>
+
+            <img src="" alt="">
+            
+       </section>
+       <!-- <hr> -->
+       <section class="screen_2 flexdirt  ">
+            <h2 class="hero maincard">Top Meals</h2>
+
+
+            <div class="  maxcard split">
+                <div class="maincard centrecard">
+                    <button>←</button>
+                </div>
+                <div class="  maxcard split">
+                    <div class="  maincard centrecard">
+                        <img class="imgfit" src="assets/chhole.png" alt="Top1">
+                    </div>
+                    <div class="  maincard centrecard">
+                        <img class="imgfit" src="assets/dossa.png" alt="Top2">
+                    </div>
+                    <div class="  maincard centrecard">
+                        <img class="imgfit" src="assets/uttapa.png" alt="Top3">
+                    </div>
+                    <div class="  maincard centrecard">
+                        <img class="imgfit" src="assets/vada.png" alt="Top4">
+                    </div>
+                </div>
+                <div class="maincard centrecard">
+                    <button>→</button>
+                </div>
+            </div>
+
+            <div class="  maincard rightmidcard">
+                <button>EXPLORE ↗</button>
+            </div>
+       </section>
+
+       <section class="screen_2">
+            <h2 class="hero">Ongoing polls</h2>
+            <iframe
+                src="https://example.com"
+                width="300"
+                height="200">
+            </iframe>
+            <p>This poll is Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus, modi esse praesentium corrupti voluptates sit saepe reprehenderit debitis?</p>
+            <a href="">Read more→</a>
+
+       </section>
+       <div id="blur-overlay"></div>
+       <div id="popup-user">
+            <h2 class="white"><strong> USER CARD </strong></h2>
+            <hr>
+            <section class="white">
+                Roll No.: <span id="getRollText">.</span><br>
+                Admin Access: <span id="getIsAdmin">.</span>
+            </section>
+            <hr>
+            <section>
+                <form action="">
+                    <input type="password" placeholder="Enter Admin Key" id="adminUse"> <button type="button" onclick="adminAccess()">Admin Access</button><br>
+                    <input type="text" placeholder="Enter Roll No" id="switchUse"> <button type="button" onclick="switchUser()">Switch Account</button><br><br>
+                    <button type="button" onclick="continuerUser()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+    </main>
+    <hr>
+    <footer>
+        <div class=" ">
+
+            <div class="centrecard  ">
+                <img src="assets/Navy and Orange Campus Food Mark.png" alt="logo" width="60" height="30">
+                <small>(C) 2026 HallBites</small>
+            </div>
+            <div class="centrecard  ">
+                <small>Made with [hart] by <b>KodeIn KGP</b></small>
+            </div>
+        </div>
+        
+    </footer>
+    <script src="script.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

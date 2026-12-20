@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite</title>
+    <link rel="stylesheet" href="css/foodometer.css">
+</head>
+<body>
+    <header class= "header">
+        <button onclick="goHome()" id="imgbutton"><img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" ></button>
+        <!-- <img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" > -->
+        <nav>
+            <ul class="headnav">
+                <li><a href="menu.html" class="headStyle">Menu</a></li>
+                <li><a href="foodometer.html" class="headStyle">Foodometry</a></li>
+                <li><a href="community.html" class="headStyle">Community</a></li>
+                <li><button onclick="userInteraction()" class="headButtonStyle">User↗<br>
+                    <span id="userText">.</span></button></li>
+                </button></li>
+                <li><button id="adminId" onclick="adminOpen()" class="adminPower">ADMIN</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>FOOD-O-METER</h1>
+        </section>
+        <section>
+            Food Results (45) <br>
+            
+            <strong>Sorted by Ratings</strong>
+        </section>
+        <section id="cardsInto">
+            
+            
+        </section>
+        <section>
+            <div class="wt cent mid">
+                <button>←</button>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>4</button>
+                <button>5</button>
+                <button>→</button>
+            </div>
+        </section>
+
+        <div id="blur-overlay"></div>
+       <div id="popup-user">
+            <h2 class="white"><strong> USER CARD </strong></h2>
+            <hr>
+            <section class="white">
+                Roll No.: <span id="getRollText">.</span><br>
+                Admin Access: <span id="getIsAdmin">.</span>
+            </section>
+            <hr>
+            <section>
+                <form action="">
+                    <input type="password" placeholder="Enter Admin Key" id="adminUse"> <button type="button" onclick="adminAccess()">Admin Access</button><br>
+                    <input type="text" placeholder="Enter Roll No" id="switchUse"> <button type="button" onclick="switchUser()">Switch Account</button><br><br>
+                    <button type="button" onclick="continuerUser()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+        <div id="blur-overlay"></div>
+        <div id="popup-fom">
+            <h2>Give Your Rating</h2>
+            <hr>
+            <section>
+                <form action="">
+                    <div>
+                        <label for="">
+                            <input class="wt" type="number" id="ratingInput" min="1" max="5" step="0.1" placeholder="Enter Rating 1-5">
+                        </label>
+                    </div> 
+                    <hr>
+                    <button type="button" onclick="continuerFom()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+
+    </main>
+
+    <footer>
+        <hr>
+        <div class=" ">
+
+            <div class="cent mid">
+                <img src="assets/Navy and Orange Campus Food Mark.png" alt="logo" width="60" height="30">
+                <small>(C) 2026 HallBites</small>
+            </div>
+            <div class="cent mid">
+                <small>Made with [hart] by <b>KodeIn KGP</b></small>
+            </div>
+        </div>
+        
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>

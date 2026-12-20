@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hall Bite</title>
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+    <header class= "header">
+        <button onclick="goHome()" id="imgbutton"><img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" ></button>
+        <!-- <img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" > -->
+        <nav>
+            <ul class="headnav">
+                <li><a href="menu.html" class="headStyle">Menu</a></li>
+                <li><a href="foodometer.html" class="headStyle">Foodometry</a></li>
+                <li><a href="community.html" class="headStyle">Community</a></li>
+                <li><button onclick="userInteraction()" class="headButtonStyle">User↗<br>
+                    <span id="userText">.</span></button></li>
+                </button></li>
+                <li><button id="adminId" onclick="adminOpen()" class="adminPower">ADMIN</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div id="overlay">
+        <div class="flexbox">
+            <div class="flex3">
+                <section>
+                    <h1>Mess Menu in {Lal Bahadur Shashtri} Hall of Residence</h1>
+                </section>
+                <section>
+                    <button onclick="openPopup()">Filter ☰</button>
+                    <button onclick="openPopup2()">Sort by ↓</button>
+                </section>
+                <section>
+                    <div class="">
+                        <div class="flexbox margright"> 
+                            <div class="flex1">All</div>
+                            <div class="flex1">Breakfast</div>
+                            <div class="flex1">Lunch</div>
+                            <div class="flex1">Snacks</div>
+                            <div class="flex1">Dinner</div>
+                        </div>
+                    </div>
+                </section>
+                <hr>
+                <section>
+
+                    <div id="imgContainer" class="adjust imageGrid">
+                        
+                    </div>
+                </section>
+            </div>
+
+            <div class="flex1 bord">
+                <section>
+                    <div class="pad mid cent occupy">
+                        <button>
+                            <span id="dateput">.▼</span></button>
+                            
+                    </div>
+
+                    <div class="padleft">
+                        <h2 class="under">Breakfast</h2>
+                        <div id="breakfast">
+
+                        </div>
+                        <h2 class="under">Lunch</h2>
+                        <div id="lunch">
+                            
+                        </div>
+                        <h2 class="under">Snacks</h2>
+                        <div id="snacks">
+                            
+                        </div>
+                        <h2 class="under">Dinner</h2>
+                        <div id="dinner">
+                            
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+        </div>
+        <div id="blur-overlay"></div>
+        <div id="popup">
+            <section class="flexbox">
+                <div class="flex1"> <button>Day of the Week</button></div>
+                <div class="flex1"> <button>Meal Category</button></div>
+                <div class="flex1"> <button>Food Type</button></div>
+                <div class="flex1"> <button>Rating</button></div>
+            </section>
+            <hr>
+            <section>
+                <form action="">
+                    <div>
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-0"> Sunday
+                        </label>
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-1"> Monday
+                        </label>
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-2"> Tueday
+                        </label>
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-3"> Wednesday
+                        </label>
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-4"> Thursday
+                        </label> 
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-5"> Friday
+                        </label> 
+                        <label for="">
+                            <input type="checkbox" name="filter-day" id="filter-day-6"> Saturday
+                        </label> 
+                    </div>
+                    <div>
+                        <label>
+                            <input type="checkbox" name="filter-meal" id="filter-meal-0"> Breakfast
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-meal" id="filter-meal-1"> Lunch
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-meal" id="filter-meal-2"> Snacks
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-meal" id="filter-meal-3"> Dinner
+                        </label> 
+                    </div>
+                    <div>
+                        <label>
+                            <input type="checkbox" name="filter-type" id="filter-type-0"> Veg
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-type" id="filter-type-1"> Non-Veg
+                        </label> 
+                    </div>
+                    <div>
+                        <label>
+                            <input type="checkbox" name="filter-rate" id="filter-rate-0"> Below 1
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-rate" id="filter-rate-1"> 1-2
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-rate" id="filter-rate-2"> 2-3
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-rate" id="filter-rate-3"> 3-4
+                        </label> 
+                        <label>
+                            <input type="checkbox" name="filter-rate" id="filter-rate-4"> 4-5
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <input type="checkbox" name="filter-type" id="filter-fav"> Favourites
+                        </label> 
+                    </div>
+                    <hr>
+                    <button type="reset" >Clear</button>
+                    <button type="button" onclick="continuer()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+        <div id="popup2">
+            <h2>Sort By</h2>
+            <hr>
+            <section>
+                <form action="">
+                    <div>
+                        <label for="">
+                            <input type="radio" name="sort" id="sort-AZ"> A-Z
+                            <input type="radio" name="sort" id="sort-rating-top"> Most Rated
+                            <input type="radio" name="sort" id="sort-rating-back"> Least Rated
+                        </label>
+                    </div> 
+                    <hr>
+                    <button type="button" onclick="continuer2()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+        <div id="popup-user">
+            <h2 class="white"><strong> USER CARD </strong></h2>
+            <hr>
+            <section class="white">
+                Roll No.: <span id="getRollText">.</span><br>
+                Admin Access: <span id="getIsAdmin">.</span>
+            </section>
+            <hr>
+            <section>
+                <form action="">
+                    <input type="password" placeholder="Enter Admin Key" id="adminUse"> <button type="button" onclick="adminAccess()">Admin Access</button><br>
+                    <input type="text" placeholder="Enter Roll No" id="switchUse"> <button type="button" onclick="switchUser()">Switch Account</button><br><br>
+                    <button type="button" onclick="continuerUser()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+        
+    </main>
+    <hr>
+    <footer>
+        <div class=" ">
+            <small>Please Read 'ReadMe' in the github, otherwise you might miss on all the features</small>
+            <div class="cent mid">
+                <img src="assets/Navy and Orange Campus Food Mark.png" alt="logo" width="60" height="30">
+                <small>(C) 2026 HallBites</small>
+            </div>
+            <div class="cent mid">
+                <small>Made with [hart] by <b>KodeIn KGP</b></small>
+            </div>
+        </div>
+        
+    </footer>
+    <script src="spawnImages.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HallBite</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <header class= "header">
+        <button onclick="goHome()" id="imgbutton"><img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" ></button>
+        <!-- <img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" > -->
+        <nav>
+            <ul class="headnav">
+                <li><a href="menu.html" class="headStyle">Menu</a></li>
+                <li><a href="foodometer.html" class="headStyle">Foodometry</a></li>
+                <li><a href="community.html" class="headStyle">Community</a></li>
+                <li><button onclick="userInteraction()" class="headButtonStyle">User↗<br>
+                    <span id="userText">.</span></button></li>
+                </button></li>
+                <li><button id="adminId" onclick="adminOpen()" class="adminPower">ADMIN</button></li>
+            </ul>
+        </nav>
+    </header>
+    </header>
+    <main>
+        <section>
+            <h1>ADMIN Dashboard</h1>
+        </section>
+        <section>
+            <h2>
+                Total Number of Dishes
+            </h2>
+        </section>
+        <section>
+            <h2>Average Food Rating</h2>
+            <button>View</button>
+        </section>
+        <section>
+            <h2>Total Feedback Submissions</h2>
+        </section>
+        <section>
+            <h2>Current Poll Participation and Voting Results</h2>
+        </section>
+        <section>
+            <h2>Most Popular Dish of the week</h2>
+        </section>
+        <h1>MESS</h1>
+        <hr>
+        <section>
+            <button onclick="openPopupAdmin1()">
+                <h2>Add New Food Item</h2>
+            </button>
+            <button onclick="openPopupAdmin2()">
+                <h2>Edit Food Item</h2>
+            </button>
+            <button onclick="openPopupAdmin3()">
+                <h2>Delete Food Item</h2>
+            </button>
+            <button>
+                <h2>Refresh Menu</h2>
+            </button>
+        </section>
+        <section> 
+            <h1>FEEDBACK</h1>
+            <button>
+                <h2>Refresh Menu</h2>
+            </button>
+        </section>
+        <section>
+            <h1>POLLS</h1>
+            <button>
+                <h2>Refresh Menu</h2>
+            </button>
+        </section>
+        <div id="blur-overlay"></div>
+        <div id="popup-admin1">
+            <h2>New Food Item</h2>
+            <hr>
+            <fieldset>
+                <legend>Details</legend>
+                <form action="">
+                    <div>
+                        <label for="">
+                            <strong>Enter name of food item: </strong> 
+                            <input class="" id="ratingInput" placeholder="Enter Name">
+                        </label> <br>
+                        <label for="">
+                            <strong>Attach Image for the item: </strong> 
+                            <input class="" id="ratingInput" placeholder="Attack Image Link">
+                        </label> <br>
+                        <label for="">
+                            <strong>Is it Vegetarian: </strong> 
+                            <input class="" id="ratingInput" type="checkbox">
+                        </label> <br>
+                        <label for="">
+                            <strong>Meal Time: </strong> 
+                            <input class="" id="ratingInput" type="checkbox"><label> Breakfast</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Lunch</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Snacks</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Dinner</label>
+                        </label> <br>
+                        <label for="">
+                            <strong>Day of the Week: </strong> 
+                            <input class="" id="ratingInput" type="checkbox"><label> Sunday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Monday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Tuesday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Wednesday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Thursday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Friday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Saturday</label>
+                        </label> <br>
+                        <label for="">
+                            <strong>Is it special: </strong>
+                            <input class="" id="ratingInput" type="checkbox">
+                        </label> <br>
+                    </div> 
+                    <hr>
+                    <button type="button" onclick="continuerAdmin1()">Cancel</button>
+                    <button type="button" onclick="submitAdmin1()">Submit</button>
+                </form>
+
+            </fieldset>
+        </div>
+        <div id="popup-admin2">
+            <h2>Edit Food Item</h2>
+            <hr>
+            <fieldset>
+                <legend>Details</legend>
+                <form action="">
+                    <div>
+                        <small>Note: Name cannot be edited</small><br>
+                        <label for="">
+                            <strong>Name of food item: </strong> 
+                            <input class="" id="ratingInput" placeholder="Enter Name of food item, whose details you want to edit">
+                        </label> <br>
+                        <label for="">
+                            <strong>Attach different Image for the item: </strong> 
+                            <input class="" id="ratingInput" placeholder="Attack Image Link">
+                        </label> <br>
+                        <label for="">
+                            <strong>Is it Vegetarian: </strong> 
+                            <input class="" id="ratingInput" type="checkbox">
+                        </label> <br>
+                        <label for="">
+                            <strong>Meal Time: </strong> 
+                            <input class="" id="ratingInput" type="checkbox"><label> Breakfast</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Lunch</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Snacks</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Dinner</label>
+                        </label> <br>
+                        <label for="">
+                            <strong>Day of the Week: </strong> 
+                            <input class="" id="ratingInput" type="checkbox"><label> Sunday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Monday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Tuesday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Wednesday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Thursday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Friday</label>
+                            <input class="" id="ratingInput" type="checkbox"><label> Saturday</label>
+                        </label> <br>
+                        <label for="">
+                            <strong>Is it special: </strong>
+                            <input class="" id="ratingInput" type="checkbox">
+                        </label> <br>
+                    </div> 
+                    <hr>
+                    <button type="button" onclick="continuerAdmin2()">Cancel</button>
+                    <button type="button" onclick="continuerFom()">Submit</button>
+                </form>
+
+            </fieldset>
+        </div>
+        <div id="popup-admin3">
+            <h2>Delete Food Item</h2>
+            <hr>
+            <fieldset>
+                <legend>Details</legend>
+                <form action="">
+                    <div>
+                        <label for="">
+                            <strong>Name of food item: </strong> 
+                            <input class="" id="ratingInput" placeholder="Enter Name of food item, whose details you want to edit">
+                        </label> <br>
+                        
+                            <strong>I Acknowledge this action cannot be undo: </strong>
+                            <input class="" id="ratingInput" type="checkbox">
+                        </label> <br>
+                    </div> 
+                    <hr>
+                    <button type="button" onclick="continuerAdmin3()">Cancel</button>
+                    <button type="button" onclick="continuerFom()">Submit</button>
+                </form>
+
+            </fieldset>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

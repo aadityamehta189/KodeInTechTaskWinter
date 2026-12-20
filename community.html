@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALLBITE</title>
+    <link rel="stylesheet" href="css/community.css">
+</head>
+<body>
+   <header class= "header">
+        <button onclick="goHome()" id="imgbutton"><img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" ></button>
+        <!-- <img src="assets/Navy and Orange Campus Food Mark.png" alt="Logo" > -->
+        <nav>
+            <ul class="headnav">
+                <li><a href="menu.html" class="headStyle">Menu</a></li>
+                <li><a href="foodometer.html" class="headStyle">Foodometry</a></li>
+                <li><a href="community.html" class="headStyle">Community</a></li>
+                <li><button onclick="userInteraction()" class="headButtonStyle">User↗<br>
+                    <span id="userText">.</span></button></li>
+                </button></li>
+                <li><button id="adminId" onclick="adminOpen()" class="adminPower">ADMIN</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Community</h1>
+            <p>Ready for Some Anonymous Voting, Chi Chui CHA!!</p>
+        </section>
+        <section>
+            <div class="polls ">
+                <li> <a href=""> Active Polls </a> </li>
+                <li><a href=""> Polls </a></li>
+                <li> <a href=""> Feedback Form</a></li>
+                <li> <a href=""> Feedback Corner</a></li>
+            </div>
+            <div class="card">
+                <div>Replace Chhole Bhatura with Upma?</div>
+                <div>
+                    <button class="yes">
+                        <div>Yes</div>
+                        <div>1%</div>
+                    </button>
+                    <button class="no">
+                        <div>No</div>
+                        <div>99%</div>
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <div>Free Coupon to Hall Dinner?</div>
+                <div>
+                    <button class="yes">
+                        <div>Yes</div>
+                        <div>89%</div>
+                    </button>
+                    <button class="no">
+                        <div>No</div>
+                        <div>11%</div>
+                    </button>
+                </div>
+            </div>
+            <div class="card">
+                <div>Timings for Hall Dinner</div>
+                <div>
+                    <button class="poll1">
+                        <div>6:30 - 8:30</div>
+                        <div>5%</div>
+                    </button>
+                    <button class="poll2">
+                        <div>7:00 - 9:00</div>
+                        <div>50%</div>
+                    </button>
+                    <button class="poll1">
+                        <div>7:30 - 9:30</div>
+                        <div>40%</div>
+                    </button>
+                    <button class="poll2">
+                        <div>8:00 - 10:00</div>
+                        <div>1%</div>
+                    </button>
+                    <button class="poll1">
+                        <div>8:30 - 10:30</div>
+                        <div>4%</div>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section>
+            <fieldset>
+                <legend>FEEDBACK FORM</legend>
+                
+                <strong>Category: </strong>
+                
+                <input type="radio" name="" id=""> 
+                <label for="">Food Quality</label>
+
+                <input type="radio" name="" id=""> 
+                <label for="">Hygeine</label>
+
+                <input type="radio" name="" id=""> 
+                <label for="">Service and Staff</label>
+
+                <input type="radio" name="" id=""> 
+                <label for="">Menu/Timings</label>
+
+                <input type="radio" name="" id=""> 
+                <label for="">Infrastructure</label>
+
+                <br><br>
+                <label for=""></label>Feedback: 
+                <textarea name="" id=""></textarea>
+            </fieldset>
+        </section>
+        <div id="blur-overlay"></div>
+       <div id="popup-user">
+            <h2 class="white"><strong> USER CARD </strong></h2>
+            <hr>
+            <section class="white">
+                Roll No.: <span id="getRollText">.</span><br>
+                Admin Access: <span id="getIsAdmin">.</span>
+            </section>
+            <hr>
+            <section>
+                <form action="">
+                    <input type="password" placeholder="Enter Admin Key" id="adminUse"> <button type="button" onclick="adminAccess()">Admin Access</button><br>
+                    <input type="text" placeholder="Enter Roll No" id="switchUse"> <button type="button" onclick="switchUser()">Switch Account</button><br><br>
+                    <button type="button" onclick="continuerUser()">Continue</button>
+                </form>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <hr>
+        <div class=" ">
+
+            <div class="cent mid">
+                <img src="assets/Navy and Orange Campus Food Mark.png" alt="logo" width="60" height="30">
+                <small>(C) 2026 HallBites</small>
+            </div>
+            <div class="cent mid">
+                <small>Made with [hart] by <b>KodeIn KGP</b></small>
+            </div>
+        </div>
+        
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
