@@ -1,0 +1,41 @@
+.heightvh{
+    min-height: 100vh;
+}
+
+.bg{
+    background-color: whitesmoke;
+}
+
+.split{
+    display: flex;
+    padding: 2px;
+    padding-top: 10px;
+}
+
+h1{
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 60px;
+}
+
+h2{
+    font-family: 'Montserrat';
+    font-weight: 500;
+}
+
+.welcBody{
+    font-family: 'inter';
+}
+
+.welcButton{
+    font-family: 'poppins';
+    font-weight: 500;
+}
+
+.inp{
+    display: flex;
+}
+
+.adminButton{
+    margin-left: 20px;
+}

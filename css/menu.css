@@ -1,0 +1,228 @@
+.header{
+    border: 4px darkblue solid;
+    border-radius: 3%;
+    background-color: lightblue;
+    display: flex;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    justify-content: space-between;
+}
+
+.header img{
+    width: 100px;
+    height: auto;
+}
+
+.headnav{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    padding-right: 10px;
+}
+
+.headStyle{
+    color: navy;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.headButtonStyle{
+    background-color: navy;
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in;
+}
+
+.headButtonStyle:hover{
+    background-color: darkorange;
+}
+
+.headStyle:hover{
+    color: darkorange;
+}
+
+.removeList{
+    list-style: none;
+    
+}
+
+.flexbox{
+    display: flex;
+}
+
+.flex1{
+    flex: 1;
+}
+
+.flex3{
+    flex:3
+}
+
+.flex5{
+    flex:5;
+}
+
+.margright{
+    margin-right: 20%;
+}
+
+.bord{
+    border: 2px black solid;
+}
+
+.adjust{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.imageGrid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+}
+
+.imgBord{
+    border: 5px black solid;
+    border-radius: 5%;
+    width: 100%;
+    height: 100%;
+}
+
+.bg{
+    background-color: greenyellow;
+}
+
+.marginL{
+    margin-left: 2%;
+}
+
+.occupy{
+    height: 5vh;
+}
+
+.pad{
+    padding: 5px;
+}
+
+.padleft{
+    padding-left: 10px;
+}
+
+.mid{
+    justify-content: center;
+}
+
+.cent{
+    display: flex;
+    align-items: center;
+}
+
+#imgbutton{
+    border: none;
+    background: none;
+    transition: background-color 0.2s ease;
+}
+
+#imgbutton:hover{
+    background-color: lightcyan;
+}
+
+.ht{
+    height: 100%;
+}
+
+.under{
+    text-decoration: underline;
+}
+.white{
+    color: white;
+}
+
+.hidden{
+    display: none;
+}
+
+.test{
+    border: red 3px solid;
+}
+
+#blur-overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+
+    z-index: 10;
+    display: none;
+}
+
+#popup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    width: 350px;
+    padding: 25px;
+
+    background: white;
+    border-radius: 15px;
+
+    z-index: 11;
+    display: none;
+}
+
+#popup2{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    width: 350px;
+    padding: 25px;
+
+    background: white;
+    border-radius: 15px;
+
+    z-index: 11;
+    display: none;
+}
+#popup-user{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    width: 350px;
+    padding: 25px;
+
+    background: navy ;
+    border-radius: 15px;
+
+    z-index: 11;
+    display: none;
+}
+
+.adminPower{
+    background-color: rgb(120, 24, 127);
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in;
+    padding: 10px;
+    /* padding: 2px; */
+    /* padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 2px;
+    margin-bottom: 2px; */
+}
+
+.adminPower:hover{
+    background-color: darkorange;
+}
